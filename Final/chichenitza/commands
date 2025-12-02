@@ -1,0 +1,7 @@
+Startup
+
+php -S localhost:8000
+
+Kill
+
+pkill php

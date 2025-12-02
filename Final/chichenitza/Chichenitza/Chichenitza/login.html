@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Chichén Itzá | Iniciar sesión</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+</head>
+
+<body>
+    <div class="site-shell">
+        <header class="app-header">
+            <div class="app-header-inner">
+                <div class="brand-text">
+                    <strong>Chichén Itzá</strong>
+                    <span>Recorridos virtuales</span>
+                </div>
+
+                <nav class="app-nav" aria-label="Navegación principal">
+                    <a href="index.html">Inicio</a>
+                    <a href="login.html" class="active">Iniciar sesión</a>
+                    <a href="register.html">Registrarse</a>
+                </nav>
+            </div>
+        </header>
+
+        <main class="app-main">
+            <section class="auth-section">
+                <h1>Iniciar sesión</h1>
+                <form id="login-form" class="auth-form" action="login.php" method="POST">
+                    <label class="form-label">
+                        Correo electrónico
+                        <input type="email" name="email" required placeholder="tucorreo@ejemplo.com" />
+                    </label>
+                    <label class="form-label">
+                        Contraseña
+                        <input type="password" name="password" required placeholder="••••••••" />
+                    </label>
+                    <button type="submit" class="btn btn-primary">Entrar</button>
+                </form>
+                <p class="auth-note">
+                    ¿No tienes cuenta?
+                    <a href="register.html">Regístrate aquí</a>.
+                </p>
+            </section>
+        </main>
+
+        <footer class="app-footer">
+            Proyecto académico · Chichén Itzá Virtual
+        </footer>
+    </div>
+</body>
+
+</html>

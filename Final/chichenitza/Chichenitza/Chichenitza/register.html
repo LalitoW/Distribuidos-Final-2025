@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Chichén Itzá | Registro</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+</head>
+
+<body>
+    <div class="site-shell">
+        <header class="app-header">
+            <div class="app-header-inner">
+                <div class="brand-text">
+                    <strong>Chichén Itzá</strong>
+                    <span>Recorridos virtuales</span>
+                </div>
+
+                <nav class="app-nav" aria-label="Navegación principal">
+                    <a href="index.html">Inicio</a>
+                    <a href="login.html">Iniciar sesión</a>
+                    <a href="register.html" class="active">Registrarse</a>
+                </nav>
+            </div>
+        </header>
+
+        <main class="app-main">
+            <section class="auth-section">
+                <h1>Crear cuenta</h1>
+                <form id="register-form" class="auth-form" action="register.php" method="POST">
+                    <label class="form-label">
+                        Nombre completo
+                        <input type="text" name="nombre" required placeholder="Tu nombre" />
+                    </label>
+                    <label class="form-label">
+                        Correo electrónico
+                        <input type="email" name="email" required placeholder="tucorreo@ejemplo.com" />
+                    </label>
+                    <label class="form-label">
+                        Contraseña
+                        <input type="password" name="password" required placeholder="Mínimo 8 caracteres" />
+                    </label>
+                    <label class="form-label">
+                        Confirmar contraseña
+                        <input type="password" name="password_confirm" required placeholder="Repite la contraseña" />
+                    </label>
+                    <div class="form-group">
+                <label for="zona_geografica">Zona Geográfica</label>
+                <select id="zona_geografica" name="zona_geografica" required>
+                    <option value="" disabled selected>Selecciona tu zona</option>
+                    <option value="México - Local">México - Local (Yucatán)</option>
+                    <option value="México - Nacional">México - Nacional</option>
+                    <option value="Norteamérica">Norteamérica (USA/Canadá)</option>
+                    <option value="Sudamérica">Sudamérica</option>
+                    <option value="Europa">Europa</option>
+                    <option value="Asia">Asia</option>
+                    <option value="Otro">Otro</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn-primary">Registrarse</button>
+                </form>
+                <p class="auth-note">
+                    ¿Ya tienes cuenta?
+                    <a href="login.html">Inicia sesión aquí</a>.
+                </p>
+            </section>
+        </main>
+
+        <footer class="app-footer">
+            Proyecto académico · Chichén Itzá Virtual
+        </footer>
+    </div>
+</body>
+
+</html>
